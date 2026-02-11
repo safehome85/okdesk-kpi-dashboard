@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Секреты (токен API не должен попадать в репозиторий)
+settings.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
